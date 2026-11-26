@@ -1,0 +1,117 @@
+{
+ "snapshot": "2026-11-27",
+ "source": "https://gtm-tool-finder-api.jaizendra.workers.dev",
+ "category_page": "https://www.onegtmlab.dev/tool-directory/research-and-scraping",
+ "tools": [
+  {
+   "id": "apify",
+   "name": "Apify",
+   "category": "research-and-scraping",
+   "url": "https://www.onegtmlab.dev/tool-directory/research-and-scraping/apify",
+   "description": "Apify API: Cloud platform and marketplace of ready-made scrapers ('Actors') you run by API, with built-in storage, proxies, schedules, webhooks and an"
+  },
+  {
+   "id": "brightdata",
+   "name": "Bright Data",
+   "category": "research-and-scraping",
+   "url": "https://www.onegtmlab.dev/tool-directory/research-and-scraping/brightdata",
+   "description": "Bright Data API: Web data platform: proxy networks, unblocking/SERP/browser APIs, vendor-maintained scraper APIs for big sites (LinkedIn, Amazon"
+  },
+  {
+   "id": "dataforseo",
+   "name": "DataForSEO",
+   "category": "research-and-scraping",
+   "url": "https://www.onegtmlab.dev/tool-directory/research-and-scraping/dataforseo",
+   "description": "DataForSEO API: Pay-as-you-go SEO and search data APIs: SERPs (Google, Bing, YouTube, AI Mode), keyword volumes, backlinks, DataForSEO Labs, on-page"
+  },
+  {
+   "id": "exa",
+   "name": "Exa",
+   "category": "research-and-scraping",
+   "url": "https://www.onegtmlab.dev/tool-directory/research-and-scraping/exa",
+   "description": "Exa API: AI-native web search API with its own index: search, page contents, cited answers, scheduled monitors, async research Agent, and Websets for"
+  },
+  {
+   "id": "firecrawl",
+   "name": "Firecrawl",
+   "category": "research-and-scraping",
+   "url": "https://www.onegtmlab.dev/tool-directory/research-and-scraping/firecrawl",
+   "description": "Firecrawl API: Credit-based API that turns any URL or whole site into LLM-ready markdown/JSON: scrape, crawl, map, search, browser interact, file parse"
+  },
+  {
+   "id": "parallel-ai",
+   "name": "Parallel AI",
+   "category": "research-and-scraping",
+   "url": "https://www.onegtmlab.dev/tool-directory/research-and-scraping/parallel-ai",
+   "description": "Parallel AI API: Pay-as-you-go web APIs for AI agents on Parallel's own index: Search, Extract, Task (deep research and structured enrichment with"
+  },
+  {
+   "id": "tavily",
+   "name": "Tavily",
+   "category": "research-and-scraping",
+   "url": "https://www.onegtmlab.dev/tool-directory/research-and-scraping/tavily",
+   "description": "Tavily API: Credit-based web search, extract, map, crawl and research API built for AI agents, with a hosted MCP server and a keyless free mode."
+  }
+ ],
+ "comparisons": [
+  {
+   "id": "apify-vs-brightdata",
+   "name": "Apify vs Bright Data",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/apify-vs-brightdata",
+   "description": "Apify vs Bright Data for web scraping: plans vs prepaid wallet, cost per record and per compute unit, free tiers, proxies, rate limits, webhooks and MCP.",
+   "tools": [
+    "apify",
+    "brightdata"
+   ]
+  },
+  {
+   "id": "apify-vs-firecrawl",
+   "name": "Apify vs Firecrawl",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/apify-vs-firecrawl",
+   "description": "Apify vs Firecrawl for web scraping: free plans, unit costs, rate limits, ready-made scrapers, MCP servers and US prices, verified 25 Oct 2026.",
+   "tools": [
+    "apify",
+    "firecrawl"
+   ]
+  },
+  {
+   "id": "exa-vs-parallel-ai",
+   "name": "Exa vs Parallel",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/exa-vs-parallel-ai",
+   "description": "Exa vs Parallel for AI agents: cost per 1,000 searches, page extraction, research runs, entity lists, free credit, rate limits, MCP and data terms.",
+   "tools": [
+    "exa",
+    "parallel-ai"
+   ]
+  },
+  {
+   "id": "exa-vs-tavily",
+   "name": "Exa vs Tavily",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/exa-vs-tavily",
+   "description": "Exa vs Tavily for AI agent web search: cost per 1,000 searches, free tiers, rate limits, map and crawl, MCP setup. Prices verified 25 Oct 2026.",
+   "tools": [
+    "exa",
+    "tavily"
+   ]
+  },
+  {
+   "id": "exa-vs-theirstack",
+   "name": "Exa vs TheirStack",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/exa-vs-theirstack",
+   "description": "Exa vs TheirStack: web and company search vs job-posting and tech-stack data, pay as you go vs credit plans, rate limits, webhooks and MCP.",
+   "tools": [
+    "exa"
+   ]
+  },
+  {
+   "id": "parallel-ai-vs-tavily",
+   "name": "Parallel vs Tavily",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/parallel-ai-vs-tavily",
+   "description": "Parallel vs Tavily for AI agents: cost per 1,000 searches, extract, crawl, research and enrichment APIs, free tiers, rate limits and MCP servers. Oct 2026.",
+   "tools": [
+    "parallel-ai",
+    "tavily"
+   ]
+  }
+ ]
+}
