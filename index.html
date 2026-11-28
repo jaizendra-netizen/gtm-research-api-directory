@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gtm-research-api-directory | OneGTMLab</title>
+<meta name="description" content="Go CLI indexing the 7 research and web-scraping APIs reviewed in the OneGTMLab tool directory and their comparison pages.">
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1b1f23}pre{background:#f6f8fa;padding:1rem;overflow:auto}code{background:#f6f8fa;padding:.1em .3em}table{border-collapse:collapse}td,th{border:1px solid #d0d7de;padding:.3rem .6rem}</style>
+</head><body>
+<main>
+<h1 dir="auto">gtm-research-api-directory</h1>
+<p dir="auto">A small Go command line (single static binary, no dependencies) that indexes the <strong>7 research and web-scraping APIs</strong><br>
+reviewed in the OneGTMLab tool directory and the comparison pages that involve them. The category overview, with cost per call,<br>
+plans, rate limits and MCP notes for each tool, is at<br>
+<a href="https://www.onegtmlab.dev/tool-directory/research-and-scraping">onegtmlab.dev/tool-directory/research-and-scraping</a>.</p>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">go run <span class="pl-c1">.</span> list
+go run <span class="pl-c1">.</span> compare tavily      <span class="pl-c"><span class="pl-c">#</span> every comparison page that involves Tavily</span>
+go run <span class="pl-c1">.</span> coverage            <span class="pl-c"><span class="pl-c">#</span> tools ranked by number of comparison pages</span>
+go run <span class="pl-c1">.</span> <span class="pl-k">export</span> csv          <span class="pl-c"><span class="pl-c">#</span> or md</span>
+go build -o gtm-research-api-directory <span class="pl-c1">.</span></pre></div>
+<p dir="auto">The data in <code class="notranslate">data/directory.json</code> is embedded in the binary (<code class="notranslate">go:embed</code>). It is a snapshot (27 Nov 2026) of the free, key-less<br>
+<a href="https://gtm-tool-finder-api.jaizendra.workers.dev">GTM Tool Finder API</a> and holds ids, names, URLs and the short descriptions it returns.</p>
+<h2 dir="auto">The 7 tools</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Tool</th>
+<th>Page</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apify</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/research-and-scraping/apify">API review</a></td>
+</tr>
+<tr>
+<td>Bright Data</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/research-and-scraping/brightdata">API review</a></td>
+</tr>
+<tr>
+<td>DataForSEO</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/research-and-scraping/dataforseo">API review</a></td>
+</tr>
+<tr>
+<td>Exa</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/research-and-scraping/exa">API review</a></td>
+</tr>
+<tr>
+<td>Firecrawl</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/research-and-scraping/firecrawl">API review</a></td>
+</tr>
+<tr>
+<td>Parallel AI</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/research-and-scraping/parallel-ai">API review</a></td>
+</tr>
+<tr>
+<td>Tavily</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/research-and-scraping/tavily">API review</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2 dir="auto">The comparison pages</h2>
+<ul dir="auto">
+<li><a href="https://www.onegtmlab.dev/tool-directory/compare/apify-vs-brightdata">Apify vs Bright Data</a></li>
+<li><a href="https://www.onegtmlab.dev/tool-directory/compare/apify-vs-firecrawl">Apify vs Firecrawl</a></li>
+<li><a href="https://www.onegtmlab.dev/tool-directory/compare/exa-vs-parallel-ai">Exa vs Parallel</a></li>
+<li><a href="https://www.onegtmlab.dev/tool-directory/compare/exa-vs-tavily">Exa vs Tavily</a></li>
+<li><a href="https://www.onegtmlab.dev/tool-directory/compare/exa-vs-theirstack">Exa vs TheirStack</a></li>
+<li><a href="https://www.onegtmlab.dev/tool-directory/compare/parallel-ai-vs-tavily">Parallel vs Tavily</a></li>
+</ul>
+<h2 dir="auto">Test</h2>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">go vet ./... <span class="pl-k">&amp;&amp;</span> go <span class="pl-c1">test</span> ./...</pre></div>
+<h2 dir="auto">Licence</h2>
+<p dir="auto">MIT. Made by <a href="https://www.onegtmlab.dev">OneGTMLab</a>, GTM engineering for B2B teams.</p>
+</main>
+<footer><p>Source: <a href="https://github.com/jaizendra-netizen/gtm-research-api-directory">github.com/jaizendra-netizen/gtm-research-api-directory</a>. Maintained by <a href="https://www.onegtmlab.dev">OneGTMLab</a>.</p></footer>
+</body></html>

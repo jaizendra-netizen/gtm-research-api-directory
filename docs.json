@@ -1,0 +1,10 @@
+{
+  "name": "gtm-research-api-directory",
+  "description": "Go CLI indexing the 7 research and web-scraping APIs reviewed in the OneGTMLab tool directory and their comparison pages.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
